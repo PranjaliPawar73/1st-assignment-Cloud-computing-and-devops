@@ -41,7 +41,7 @@ public class Calculator {
                 System.out.println(a % b);
                 break;
             default:
-                System.out.println("Invalid choice");
+                System.out.println("Invalid choice, Enter another choice");
         }
 
         sc.close();
